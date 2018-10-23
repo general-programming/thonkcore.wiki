@@ -76,7 +76,7 @@ r|key:value,key2:value with spaces,key3:"value w/ special characters ,|:;"
 
 Event dispatch structure:
 ```
-e|key:value,key2:value with spaces,key3:"value w/ special characters ,|:;"
+e|event-name|key:value,key2:value with spaces,key3:"value w/ special characters ,|:;"
 ```
 
 # API v1
